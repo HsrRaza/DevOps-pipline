@@ -1,5 +1,3 @@
-console.log("Starting tests..");
-
-setTimeout(() => console.log("waiting for 3 seconds ..."), 3000);
-console.log("Tests completed.");
+console.log("Hello Devops");
+console.log("I am learning a CI/CD using Github Actions");
 
